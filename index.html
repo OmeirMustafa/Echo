@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Echo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud">
+        <div id="score-container">Score: <span id="score">0</span></div>
+        <div id="streak-container" class="hidden">🔥 <span id="streak">0</span></div>
+        <div id="level-dots"></div>
+    </div>
+    
+    <div id="splash-screen">
+        <div class="splash-content">
+            <h1>ECHO</h1>
+            <p>Tap to start</p>
+        </div>
+    </div>
+
+    <div id="game-over" class="hidden">
+        <div class="overlay-content">
+            <h2 id="end-message">Try again</h2>
+            <button id="retry-btn">Retry</button>
+        </div>
+    </div>
+
+    <div id="share-screen" class="hidden">
+        <div class="overlay-content">
+            <h2>Resonance Captured</h2>
+            <img id="share-image" alt="Resonance Map">
+            <button id="share-btn">Share your Echo</button>
+            <button id="continue-btn">Continue</button>
+        </div>
+    </div>
+
+    <canvas id="game-canvas"></canvas>
+    
+    <script src="game.js"></script>
+</body>
+</html>
